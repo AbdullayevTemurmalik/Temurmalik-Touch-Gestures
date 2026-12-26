@@ -1,0 +1,4 @@
+# Read-only ACL ONLY for touchpad devices (never keyboards or mice).
+# Grants the specified desktop user passive read access so Temurmalik Touch
+# Gestures can detect edge swipes on Wayland without root or the `input` group.
+ACTION=="add|change", SUBSYSTEM=="input", KERNEL=="event[0-9]*", ENV{ID_INPUT_TOUCHPAD}=="1", RUN+="/usr/bin/setfacl -m u:__USER__:r /dev/input/%k"

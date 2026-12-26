@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Temurmalik Touch Gestures
+Comment=macOS-style trackpad edge gestures for volume, brightness, and media seek
+Exec=__BIN_DIR__/ttg-gui --tray
+Icon=input-touchpad
+Terminal=false
+Categories=Utility;Settings;HardwareSettings;
+StartupNotify=false
+X-KDE-autostart-after=panel

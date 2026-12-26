@@ -1,0 +1,9 @@
+{
+  "name": "com.temurmalik.touchgestures",
+  "description": "Temurmalik Touch Gestures Native Messaging Host",
+  "path": "__NATIVE_HOST_PATH__",
+  "type": "stdio",
+  "allowed_extensions": [
+    "touchgestures@temurmalik.local"
+  ]
+}

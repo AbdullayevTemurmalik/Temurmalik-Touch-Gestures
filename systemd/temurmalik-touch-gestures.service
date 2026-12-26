@@ -1,0 +1,15 @@
+[Unit]
+Description=Temurmalik Touch Gestures Background Service
+After=graphical-session.target pipewire.service
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+Environment=PYTHONPATH=__SRC_DIR__
+Environment=PYTHONUNBUFFERED=1
+ExecStart=__BIN_DIR__/ttg-service
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=graphical-session.target
